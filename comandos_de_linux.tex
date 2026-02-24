@@ -1,0 +1,885 @@
+\documentclass[]{article}
+
+\usepackage{graphicx} 
+\usepackage{float}
+\usepackage{tcolorbox}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+
+\usepackage[
+	left=2cm,
+	right=2cm,
+	top=2cm,
+	bottom=2cm
+]{geometry}
+
+\title{Guía Maestra de Administración y Scripting en Linux}
+\author{Oscar Luis Blanco Machaca}
+\date{\today}
+
+\begin{document} 
+	
+	\maketitle
+	
+	\section{Comandos Básicos (Navegación y Archivos)}
+	
+	\subsection{Gestión de directorios}
+	
+	\subsubsection{Comando ls}
+	Lista los archivos y carpetas dentro de un directorio.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/ls.png}
+		\caption{Muestra el contenido del directorio actual.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/ls_2.png}
+		\caption{Muestra el contenido en formato detallado.}
+	\end{figure}
+	
+	\subsubsection{Comando cd}
+	Permite cambiar de directorio.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/cd_1.png}
+		\caption{Entra a la carpeta llamada UMSA.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/cd_2.png}
+		\caption{Regresa al directorio anterior (sube un nivel).}
+	\end{figure}
+	
+	\subsubsection{Comando mkdir}
+	Crea un nuevo directorio (carpeta).
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/mkdir_1.png}
+		\caption{Crea una carpeta llamada "proyectos".}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/mkdir_2.png}
+		\caption{Crea la carpeta "curso" y dentro de ella "linux" (si no existen).}
+	\end{figure}
+	
+	\subsubsection{Comando pwd}
+	Muestra la ruta completa del directorio actual.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/pwd_1.png}
+		\caption{Muestra la ruta absoluta donde te encuentras.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/pwd_2.png}
+		\caption{Muestra la ruta actual usando el comando pwd dentro de echo.}
+	\end{figure}
+	
+	
+	
+	\subsection{Manipulación de archivos}
+	
+	\subsubsection{Comando cp}
+	Copia archivos o directorios.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/cp_1.png}
+		\caption{Copia archivo.txt y crea una copia llamada copia.txt.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/cp_2.png}
+		\caption{Copia la carpeta proyectos y la guarda como proyectos copia (la opción -r es para copiar directorios).}
+	\end{figure}
+	
+	\subsubsection{Comando mv}
+	Mueve archivos/directorios o los renombra.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/mv_1.png}
+		\caption{Mueve archivo.txt a la carpeta Downloads.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/mv_2.png}
+		\caption{Renombra viejo.txt a nuevo.txt.}
+	\end{figure}
+	
+	\subsubsection{Comando rm}
+	Elimina archivos o directorios.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/rm_1.png}
+		\caption{Elimina el archivo nuevo.txt.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/rm_2.png}
+		\caption{Elimina la carpeta carpeta y todo su contenido.}
+	\end{figure}
+	
+	\subsubsection{Comando touch}
+	Crea un archivo vacío o actualiza la fecha de modificación.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/touch_1.png}
+		\caption{Crea un archivo vacío llamado nuevo.txt.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/touch_2.png}
+		\caption{Si ya existe, actualiza la fecha de modificación del archivo.}
+	\end{figure}
+	
+	\subsubsection{Comando cat}
+	Muestra el contenido de un archivo en la terminal.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/cat_1.png}
+		\caption{Muestra el contenido de archivo.txt.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/cat_2.png}
+		\caption{Muestra el contenido de ambos archivos consecutivamente.}
+	\end{figure}
+	
+	
+	\subsection{Ayuda y Manuales}
+	
+	\subsubsection{Comando man}
+	Muestra el manual completo de un comando (manual pages).
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/man_1.png}
+		\caption{Muestra el manual completo del comando ls.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/man_2.png}
+		\caption{Muestra el manual del comando mkdir, incluyendo opciones y ejemplos.}
+	\end{figure}
+	
+	\subsubsection{Comando help}
+	Muestra ayuda rápida de comandos internos del shell (principalmente en Bash).
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/help_1.png}
+		\caption{Muestra ayuda rápida del comando cd.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/help_2.png}
+		\caption{Muestra información sobre cómo funciona el propio comando help.}
+	\end{figure}
+	
+	
+	
+	
+	\section{Comandos Básicos (Navegación y Archivos)}
+	
+	\subsection{Permisos y dueños}
+	
+	\subsubsection{Comando chmod}
+	Cambia los permisos de un archivo o directorio (lectura r, escritura w, ejecución x).
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/chmod_1.png}
+		\caption{Da permisos: propietario (rwx), grupo (rx), otros (rx).}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/chmod_2.png}
+		\caption{Agrega permiso de ejecución al archivo script.sh.}
+	\end{figure}
+	
+	\subsubsection{Comando chown}
+	Cambia el propietario y/o grupo de un archivo o carpeta.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/chown_1.png}
+		\caption{Cambia el propietario del archivo a juan.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/chown_2.png}
+		\caption{Cambia propietario a juan y grupo a desarrolladores.}
+	\end{figure}
+	
+		\subsection{Filtros y tuberías}
+	
+	\subsubsection{Comando grep}
+	Busca una palabra o patrón dentro de un archivo.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/grep_1.png}
+		\caption{Busca la palabra "aqui" en archivo.txt.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/grep_2.png}
+		\caption{Busca "linux" sin distinguir mayúsculas/minúsculas.}
+	\end{figure}
+	
+	\subsubsection{Comando find}
+	Busca archivos y carpetas en el sistema.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/find_1.png}
+		\caption{Busca archivo.txt en el directorio actual.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/find_2.png}
+		\caption{Busca solo directorios dentro de /home/OscarBDev/Downloads/UMSA}
+	\end{figure}
+	
+	\subsubsection{Comando head}
+	Muestra las primeras líneas de un archivo.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/head_1.png}
+		\caption{Muestra las primeras 10 líneas.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/head_2.png}
+		\caption{Muestra las primeras 5 líneas.}
+	\end{figure}
+	
+	\subsubsection{Comando sort}
+	Ordena el contenido de un archivo.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/sort_1.png}
+		\caption{Ordena alfabéticamente.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/sort_2.png}
+		\caption{Ordena en orden inverso.}
+	\end{figure}
+	
+		\subsubsection{Comando wc}
+	Cuenta líneas, palabras y caracteres.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/wc_1.png}
+		\caption{Muestra número de líneas, palabras y caracteres.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/wc_.png}
+		\caption{Cuenta solo el número de líneas.}
+	\end{figure}
+	
+	
+	
+	\subsection{Procesos y Red}
+	
+	\subsubsection{Comando top}
+	Muestra los procesos activos en tiempo real y el uso de CPU/memoria.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/top_1.png}
+		\caption{Muestra procesos en ejecución.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/top_2.png}
+		\caption{Muestra procesos del usuario OscarBDev.}
+	\end{figure}
+	
+	\subsubsection{Comando ps}
+	Muestra información de procesos en ejecución.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/ps_1.png}
+		\caption{Muestra procesos del usuario actual.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/ps_2.png}
+		\caption{Muestra todos los procesos del sistema con detalles.}
+	\end{figure}
+	
+	\subsubsection{Comando kill}
+	Finaliza un proceso mediante su PID (Process ID).
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/kill_1.png}
+		\caption{Finaliza el proceso con PID 1234.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/kill_2.png}
+		\caption{Fuerza la terminación del proceso.}
+	\end{figure}
+	
+	
+	
+	\section{Programación Shell (Bash Scripting)}
+	
+	\subsection{Estructura de un Script (Shebang)}
+	
+	\subsubsection{Shebang \#!/bin/bash}
+	Es la primera línea de un script. Indica qué intérprete debe ejecutar el archivo (en este caso, Bash).
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/shell_1.png}
+		\caption{Script básico.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/shell_1.1.png}
+		\caption{Para ejecutarlo}
+	\end{figure}
+	
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/shell_2.png}
+		\caption{Ejemplo 2: Script con comentario}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/shell_2.1.png}
+		\caption{Para ejecutarlo}
+	\end{figure}
+	
+	
+	
+	\subsection{Uso de Variables y Paso de Argumentos}
+	
+	\subsubsection{Variables}
+	Se crean sin usar int, string, etc. (Bash no requiere tipo de dato).
+
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/variable_1.png}
+		\caption{Ejemplo 1.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/variable_2.png}
+		\caption{Ejemplo 2}
+	\end{figure}
+	
+	\subsubsection{Paso de argumentos}
+	Los argumentos se reciben como:
+	\begin{itemize}
+		\item \texttt{\$1} → primer argumento
+		\item \texttt{\$2} → segundo argumento
+		\item \texttt{\$\#} → cantidad de argumentos
+	\end{itemize}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/argumento_1.png}
+		\caption{Ejemplo 1.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/argumento_1.1.png}
+		\caption{Ejecución}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/argumento_2.png}
+		\caption{Ejemplo 2}
+	\end{figure}
+	
+	
+	\subsection{Estructuras de Control}
+	
+	\subsubsection{If - else}
+	Permite tomar decisiones.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/if_1.png}
+		\caption{Ejemplo 1.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/if_2.png}
+		\caption{Ejemplo 2.}
+	\end{figure}
+	
+	\subsubsection{for}
+	Repite un bloque varias veces.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/for_1.png}
+		\caption{Ejemplo 1.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/for_2.png}
+		\caption{Ejemplo 2.}
+	\end{figure}
+	
+	
+	\subsection{Creación de un script funcional (ejemplo: un backup automatizado o un instalador de 
+		paquetes). }
+	
+	\subsubsection{Script Funcional}
+	Este script:
+	\begin{itemize}
+		\item Crea carpeta si no existe
+		\item Comprime archivos
+		\item Agrega fecha automática
+	\end{itemize}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/backup_1.png}
+		\caption{Ejemplo 1: Backup Automatizado}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/install_1.png}
+		\caption{Ejemplo 2: Instalador de Paquetes}
+	\end{figure}
+	
+	
+	
+	
+	\section{Guía de Diagnóstico (Errores Comunes)}
+	
+	\subsection{Permission denied (Uso de sudo o chmod). }
+	¿Cómo identificarlo?
+	Aparece un mensaje como:
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/permision_1.png}
+		\caption{Mensaje.}
+	\end{figure}
+	
+	Causa común:
+	\begin{itemize}
+		\item El archivo no tiene permiso de ejecución.
+		\item El usuario no tiene permisos suficientes.
+		\item Intentas acceder a archivos protegidos.
+	\end{itemize}
+	
+	Solución:
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/permision_2.png}
+		\caption{Dar permiso de ejecución.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/permision_3.png}
+		\caption{Ejecutar como superusuario.}
+	\end{figure}
+	
+	
+	\subsection{Command not found}
+	¿Cómo identificarlo?
+	Aparece un mensaje como:
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/found_1.png}
+		\caption{Mensaje.}
+	\end{figure}
+	
+	Causa común:
+	\begin{itemize}
+		\item Error de escritura (tipografía).
+		\item El programa no está instalado.
+		\item Problemas con la variable\$PATH.
+	\end{itemize}
+	
+	Solución:
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/found_2.png}
+		\caption{Verificar escritura correcta.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/found_3.png}
+		\caption{Verificar si está instalado.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/found_4.png}
+		\caption{Instalar programa.}
+	\end{figure}
+	
+	
+	
+	\subsection{No such file or directory}
+	¿Cómo identificarlo?
+	Aparece un mensaje como:
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/directory_1.png}
+		\caption{Mensaje.}
+	\end{figure}
+	
+	Causa común:
+	\begin{itemize}
+		\item Ruta incorrecta.
+		\item Diferencia entre mayúsculas y minúsculas.
+		\item Estás en el directorio equivocado.
+		\item Confusión entre ruta relativa y absoluta.
+	\end{itemize}
+	
+	Solución:
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/file_1.png}
+		\caption{Verificar dónde estás.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/file_2.png}
+		\caption{Ver contenido.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/file_3.png}
+		\caption{Ver contenido.}
+	\end{figure}
+	
+	
+	
+	\subsection{Directory not empty}
+	¿Cómo identificarlo?
+	Aparece un mensaje como:
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/empty_1.png}
+		\caption{Mensaje.}
+	\end{figure}
+	
+	Causa común:
+	\begin{itemize}
+		\item Intentas borrar una carpeta que tiene archivos dentro.
+	\end{itemize}
+	
+	Solución:
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/empty_2.png}
+		\caption{Eliminar de forma recursiva.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/empty_3.png}
+		\caption{Forzar.}
+	\end{figure}
+	
+	\subsection{File exists}
+	¿Cómo identificarlo?
+	Aparece un mensaje como:
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/exists_1.png}
+		\caption{Mensaje.}
+	\end{figure}
+	
+	Causa común:
+	\begin{itemize}
+		\item Ya existe un archivo o carpeta con ese nombre.
+	\end{itemize}
+	
+	Solución:
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/exists_2.png}
+		\caption{Verificar contenido.}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.5\textwidth]{img/exists_3.png}
+		\caption{Crear solo si no existe.}
+	\end{figure}
+	
+	
+	
+	\section{Tuberías y Redireccionamientos}
+	
+	\subsection{Standard Input, Output y Error}
+	En Linux existen tres flujos estándar:
+	
+	\subsubsection{Standard Input (stdin)}
+	\begin{itemize}
+		\item Es la entrada estándar.
+		\item Por defecto proviene del teclado.
+		\item Identificador: 0
+	\end{itemize}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=El comando espera que el usuario escriba texto (entrada desde teclado)
+		]
+		\ttfamily
+		cat
+	\end{tcolorbox}
+	
+	\subsubsection{Standard Output (stdout)}
+	\begin{itemize}
+		\item Es la salida estándar.
+		\item Por defecto se muestra en la terminal.
+		\item Identificador: 1
+	\end{itemize}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Muestra el mensaje en pantalla.
+		]
+		\ttfamily
+		echo "Hola"
+	\end{tcolorbox}
+	
+	\subsubsection{Standard Error (stderr)}
+	\begin{itemize}
+		\item Es la salida de errores.
+		\item También se muestra en la terminal.
+		\item Identificador: 2
+	\end{itemize}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Mostrará un mensaje de error.
+		]
+		\ttfamily
+		ls carpeta-inexistente
+	\end{tcolorbox}
+	
+	
+	\subsection{Operadores de Redireccionamiento}
+	
+	\subsubsection{\texttt{|} (Pipe)}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Conecta la salida de un comando con la entrada de otro.
+		]
+		\ttfamily
+		ls | grep ".txt"
+	\end{tcolorbox}
+	
+	\subsubsection{\texttt{>} (Sobrescribir)}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Redirige la salida a un archivo y sobrescribe su contenido.
+		]
+		\ttfamily
+		ls > lista.txt
+	\end{tcolorbox}
+	
+	\subsubsection{\texttt{>>} (Añadir)}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Agrega la salida al final de un archivo sin borrar lo anterior.
+		]
+		\ttfamily
+		echo "Nueva línea" >> lista.txt
+	\end{tcolorbox}
+	
+	\subsubsection{\texttt{2>} (Redirigir errores)}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Redirige únicamente los errores (stderr).
+		]
+		\ttfamily
+		ls carpeta-inexistente 2> error.txt
+	\end{tcolorbox}
+	
+	
+	
+	\section{Ejemplos Obligatorios}
+	
+	\subsection{Filtro combinado (ls + grep)}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Redirige únicamente los errores (stderr).
+		]
+		\ttfamily
+		ls | grep "reporte"
+	\end{tcolorbox}
+	
+	Explicación:
+	\begin{itemize}
+		\item ls lista archivos.
+		\item grep filtra los que contengan la palabra "reporte".
+	\end{itemize}
+	
+	
+	\subsection{Conteo y ordenamiento (cat + sort + wc -l)}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Contar líneas únicas en un archivo:
+		]
+		\ttfamily
+		cat datos.txt | sort | uniq | wc -l
+	\end{tcolorbox}
+	
+	Explicación:
+	\begin{itemize}
+		\item cat muestra el contenido.
+		\item sort ordena las líneas.
+		\item uniq elimina duplicados.
+		\item wc -l cuenta las líneas finales.
+	\end{itemize}
+	
+	\subsection{Registro de errores}
+	
+	\begin{tcolorbox}[
+		colback=black,
+		coltext=white,
+		title=Intentar listar un directorio inexistente y guardar el error:
+		]
+		\ttfamily
+		ls carpeta\_que\_no\_existe 2> errores.log
+	\end{tcolorbox}
+	
+	Explicación:
+	\begin{itemize}
+		\item \texttt{2>} redirige el error (stderr).
+		\item El mensaje se guarda en errores.log.
+		\item No se muestra en pantalla.
+	\end{itemize}
+	
+	
+	\begin{table}[H]
+		\centering
+		\small
+		\setlength{\tabcolsep}{10pt}      % espacio horizontal
+		\renewcommand{\arraystretch}{1.4} % espacio vertical
+		\begin{tabularx}{\textwidth}{|l|X|X|}
+			\hline
+			\textbf{IA utilizada} & \textbf{Prompt (instrucción exacta enviada a la IA)} & \textbf{Parte del manual generada o corregida por la IA} \\
+			\hline
+			
+			ChatGPT (OpenAI) & 
+			``Hola, me das dos ejemplos de cada comando y una breve descripción Gestión de directorios: ls, cd, mkdir, pwd.'' 
+			& Sección de Gestión de Directorios (ls, cd, mkdir, pwd). \\
+			\hline
+			
+			ChatGPT (OpenAI) & 
+			``con estos comandos también cp, mv, rm, touch, cat.'' 
+			& Sección de Gestión de Archivos (cp, mv, rm, touch, cat). \\
+			\hline
+			
+			ChatGPT (OpenAI) & 
+			``con estos comandos también Ayuda y manuales: man, help.'' 
+			& Sección de Ayuda y Manuales (man, help). \\
+			\hline
+			
+			ChatGPT (OpenAI) & 
+			``de estos comandos también me podrías pasar Permisos y dueños: chmod, chown. Filtros y tuberías: grep, find, head, tail, sort, wc. Procesos y red: top, ps, kill'' 
+			& Sección de Permisos, Filtros, Procesos y Administración del Sistema. \\
+			\hline
+			
+			ChatGPT (OpenAI) & 
+			``con esto también por fa Estructura de un script (Shebang \#!/bin/bash). Uso de variables y paso de argumentos. Estructuras de control: if-else, for, while. Creación de un script funcional...'' 
+			& Sección de Bash Scripting (estructura, variables, condicionales, bucles y scripts funcionales). \\
+			\hline
+			
+			ChatGPT (OpenAI) & 
+			``Sección IV: Guía de Diagnóstico (Errores Comunes)...'' 
+			& Sección IV – Guía de Diagnóstico (errores típicos y soluciones). \\
+			\hline
+			
+			ChatGPT (OpenAI) & 
+			``Sección V: Tuberías y Redireccionamientos...'' 
+			& Sección V – Tuberías, redireccionamientos, stdin, stdout, stderr y ejemplos prácticos. \\
+			\hline
+			
+		\end{tabularx}
+		\caption{Uso de herramientas de IA en la elaboración del manual.}
+	\end{table}
+	
+\end{document}
+
+
+
+
+
